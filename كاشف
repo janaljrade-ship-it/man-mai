@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>من معي</title>
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f1f4f8;
+  padding: 30px;
+}
+h1 { color: #16834b; }
+input, button {
+  padding: 14px;
+  margin: 10px;
+  border-radius: 8px;
+  font-size: 17px;
+}
+button {
+  background: #16834b;
+  color: white;
+  border: none;
+}
+</style>
+</head>
+<body>
+<h1>من معي؟</h1>
+<p>كاشف هوية المتصل اليمني</p>
+<input id="number" placeholder="أدخل رقم الهاتف">
+<button onclick="search()">بحث</button>
+<p id="result"></p>
+<script>
+function search() {
+ document.getElementById("result").innerText =
+ "سيتم إضافة قاعدة بيانات الأرقام قريباً";
+}
+</script>
+</body>
+</html>
